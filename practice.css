@@ -1,0 +1,47 @@
+.btn {
+    background-color: aquamarine;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+
+.highlight {
+    background-color: grey;
+    color: palevioletred;
+    align: center;
+}
+
+#heading {
+    color: brown;
+    background-color: pink;
+}
+
+h1,
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    color: blue;
+    background-color: rgb(79, 205, 79);
+}
+
+input[type="email"] {
+    background: #2b95e0;
+    color: green;
+}
+
+.card p {
+    color: #d91919;
+    background-color: bisque;
+}
+
+.name p {
+    color: aqua;
+}
+
+.menu>li {
+    color: #1565C0;
+}
+
+h2~p {
+    color: darkgoldenrod;
+    background-color: pink;
+}
